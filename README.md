@@ -53,8 +53,8 @@ Apasionada por la seguridad ofensiva, la explotación de sistemas y la escalada 
 
 ### 🎯 Writeups & Laboratorios
 
-[![Pequeñas Mentirosas](https://shields.io🐳_DockerLabs-Pequeñas_Mentirosas-1aff8c?style=for-the-badge&labelColor=0d1117)](https://github.io)
-[![BorazuwarahCTF](https://shields.io🐳_DockerLabs-BorazuwarahCTF-cc44ff?style=for-the-badge&labelColor=0d1117)](https://0xblackcanary.github.io/Manual-de-Explotacion-BorazuwarahCTF/)
+[![Pequeñas Mentirosas](https://shields.io🐳_DockerLabs-Pequeñas_Mentirosas-1aff8c?style=for-the-badge&labelColor=0d1117)]([https://github.io](https://0xblackcanary.github.io/Manual-de-Explotaci-n-Peque-as-Mentirosas/))
+[![BorazuwarahCTF](https://shields.io🐳_DockerLabs-BorazuwarahCTF-cc44ff?style=for-the-badge&labelColor=0d1117)](https://0xblackcanary.github.io/Manual-de-Explotacion-BorazuwarahCTF/))
 [![Próximo Lab 3](https://shields.io🕵️‍♂️_Lab_03-Próximamente-1aff8c?style=for-the-badge&labelColor=0d1117)](https://github.com)
 [![Próximo Lab 4](https://shields.io🛡️_Lab_04-Próximamente-cc44ff?style=for-the-badge&labelColor=0d1117)](https://github.com)
 
