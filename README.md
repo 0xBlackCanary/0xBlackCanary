@@ -51,6 +51,69 @@ Apasionada por la seguridad ofensiva, la explotación de sistemas y la escalada 
 
 ---
 
+### 🎯 Writeups & Laboratorios
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🐳 Pequeñas Mentirosas (DockerLabs)</h4>
+      <p>
+        <img src="https://shields.io" alt="DockerLabs" />
+        <img src="https://shields.io" alt="Red Team" />
+      </p>
+      <p>Auditoría completa de la máquina <b>Pequeñas Mentirosas</b>: enumeración, explotación de vulnerabilidades y escalada de privilegios.</p>
+      <p>
+        <a href="https://github.com">
+          <img src="https://shields.io" alt="Ver Writeup" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🐳 BorazuwarahCTF (DockerLabs)</h4>
+      <p>
+        <img src="https://shields.io" alt="DockerLabs" />
+        <img src="https://shields.io" alt="Dificultad" />
+      </p>
+      <p>Enumeración web con Feroxbuster, análisis de metadatos EXIF, fuerza bruta SSH con Hydra y escalada vía GTFOBins (sudo bash).</p>
+      <p>
+        <a href="https://0xblackcanary.github.io">
+          <img src="https://shields.io" alt="Ver Writeup" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🕵️‍♂️ Próximo Writeup #3</h4>
+      <p>
+        <img src="https://shields.io" alt="Plataforma" />
+        <img src="https://shields.io" alt="Estado" />
+      </p>
+      <p>Espacio reservado para tu siguiente máquina o laboratorio de pentesting.</p>
+      <p>
+        <a href="https://github.com">
+          <img src="https://shields.io" alt="Próximamente" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡️ Próximo Writeup #4</h4>
+      <p>
+        <img src="https://shields.io" alt="Plataforma" />
+        <img src="https://shields.io" alt="Estado" />
+      </p>
+      <p>Espacio reservado para tu siguiente auditoría ofensiva o análisis.</p>
+      <p>
+        <a href="https://github.com">
+          <img src="https://shields.io" alt="Próximamente" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+
+
 ### 📊 GitHub Stats
 
 <div align="center">
