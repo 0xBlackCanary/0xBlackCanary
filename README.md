@@ -58,7 +58,7 @@ Apasionada por la seguridad ofensiva, la explotación de sistemas y la escalada 
 [![BorazuwarahCTF](https://img.shields.io/badge/DockerLabs-BorazuwarahCTF-cc44ff?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117)](https://0xblackcanary.github.io/Manual-de-Explotacion-BorazuwarahCTF/)
 [![Gestión de Usuarios en Ubuntu](https://img.shields.io/badge/DockerLabs-Gesti%C3%B3n_de_Usuarios_Ubuntu-00cfff?style=for-the-badge&logo=ubuntu&logoColor=white&labelColor=0d1117)](https://0xblackcanary.github.io/-Gesti-n-de-Usuarios-y-Grupos-en-Ubuntu/)
 ![Laboratorio Propio](https://img.shields.io/badge/Laboratorio_Propio-VirtualBox-cc44ff?style=for-the-badge)
-[![Gestión de Usuarios en Ubuntu](https://img.shields.io/badge/Ubuntu_24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+[![Gestión de Usuarios en Ubuntu](https://img.shields.io/badge/Ubuntu_24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://0xblackcanary.github.io/-Gesti-n-de-Usuarios-y-Grupos-en-Ubuntu/)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 [![Version Web](https://img.shields.io/badge/Version_Web-Terminal_Operativa-1aff8c?style=for-the-badge&logo=githubpages&logoColor=black)](https://0xblackcanary.github.io/Laboratorio-Propio-SSH-Post-Explotaci-n-en-Ubuntu/)
 ![Próximo Lab 4](https://img.shields.io/badge/Lab_04-Próximamente-cc44ff?style=for-the-badge&labelColor=0d1117)
